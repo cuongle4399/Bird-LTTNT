@@ -1,0 +1,38 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Reports, documents & report builder (local only)
+*.docx
+~$*.docx
+*.pdf
+report_builder/
+
+# Local scratch & helper scripts
+run_web.bat
+web_app/app_single.py
+
+# Dataset & raw experiment artifacts
+data/
+CUB_200_2011/
+*.tgz
+*.zip
+results/
+
+# Heavy model weights (.pth) - reproduce via Colab notebook
+# Lightweight DINOv2 prototype banks (*.pt, <1 MB) & class_mapping.json are tracked for the demo
+checkpoints/*.pth
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
